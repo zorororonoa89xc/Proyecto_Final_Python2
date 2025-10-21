@@ -4,9 +4,11 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Proveedores</title>
+    <!-- CSS desde carpeta static -->
     <link rel="stylesheet" href="{{ url_for('static', filename='css/styles.css') }}">
 </head>
 <body>
+    <!-- Barra de navegación -->
     <nav>
         <ul>
             <li><a href="{{ url_for('index') }}">Inicio</a></li>
@@ -15,14 +17,17 @@
         </ul>
     </nav>
 
+    <!-- Formulario de búsqueda -->
     <h1>Buscar Proveedor</h1>
     <form id="formBuscarProveedor">
         <input type="text" id="criterioProveedor" placeholder="ID/NIT, nombre, correo o teléfono">
         <button type="submit">Buscar</button>
     </form>
 
+    <!-- Botón para listar todos los proveedores -->
     <button id="listarTodosProveedores">Listar Todos</button>
 
+    <!-- Tabla de resultados -->
     <h2>Resultados</h2>
     <table border="1" id="tablaProveedores">
         <tr>
@@ -35,6 +40,7 @@
         </tr>
     </table>
 
+    <!-- JS desde carpeta static -->
     <script src="{{ url_for('static', filename='js/proveedores.js') }}"></script>
 </body>
 </html>

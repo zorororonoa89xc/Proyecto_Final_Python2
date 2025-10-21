@@ -4,9 +4,11 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Gestión de Negocio</title>
+    <!-- CSS desde carpeta static -->
     <link rel="stylesheet" href="{{ url_for('static', filename='css/styles.css') }}">
 </head>
 <body>
+    <!-- Barra de navegación -->
     <nav>
         <ul>
             <li><a href="{{ url_for('index') }}">Inicio</a></li>
@@ -15,6 +17,7 @@
         </ul>
     </nav>
 
+    <!-- Formulario para crear cliente -->
     <h1>Crear Cliente</h1>
     <form id="formCliente">
         <input type="text" id="idCliente" placeholder="ID/NIT" required>
@@ -24,6 +27,7 @@
         <button type="submit">Agregar Cliente</button>
     </form>
 
+    <!-- Formulario para crear proveedor -->
     <h1>Crear Proveedor</h1>
     <form id="formProveedor">
         <input type="text" id="idProveedor" placeholder="ID/NIT" required>
@@ -33,6 +37,7 @@
         <button type="submit">Agregar Proveedor</button>
     </form>
 
+    <!-- JS desde carpeta static -->
     <script src="{{ url_for('static', filename='js/main.js') }}"></script>
 </body>
 </html>
