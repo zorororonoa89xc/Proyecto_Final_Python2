@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clientes</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/styles.css') }}">
+</head>
+<body>
+    <nav>
+        <ul>
+            <li><a href="{{ url_for('index') }}">Inicio</a></li>
+            <li><a href="{{ url_for('clientes_page') }}">Clientes</a></li>
+            <li><a href="{{ url_for('proveedores_page') }}">Proveedores</a></li>
+        </ul>
+    </nav>
+
+    <h1>Buscar Cliente</h1>
+    <form id="formBuscarCliente">
+        <input type="text" id="criterioCliente" placeholder="ID/NIT, nombre, correo o teléfono">
+        <button type="submit">Buscar</button>
+    </form>
+
+    <button id="listarTodosClientes">Listar Todos</button>
+
+    <h2>Resultados</h2>
+    <table border="1" id="tablaClientes">
+        <tr>
+            <th>ID/NIT</th>
+            <th>Nombre</th>
+            <th>Correo</th>
+            <th>Teléfono</th>
+            <th>Actualizar</th>
+            <th>Eliminar</th>
+        </tr>
+    </table>
+
+    <script src="{{ url_for('static', filename='js/clientes.js') }}"></script>
+</body>
+</html>

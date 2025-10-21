@@ -1,0 +1,180 @@
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* Fondo y contenedor general */
+body {
+    background: #f0f2f5;
+    color: #333;
+    padding: 20px;
+}
+
+/* Barra de navegación */
+nav {
+    background-color: #007bff;
+    padding: 10px 20px;
+    border-radius: 8px;
+    margin-bottom: 30px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+nav ul li a:hover {
+    color: #ffd700;
+}
+
+/* Títulos */
+h1 {
+    margin-bottom: 15px;
+    color: #007bff;
+}
+
+/* Formularios */
+form {
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    box-shadow: 0px 4px 8px rgba(0,0,0,0.1);
+}
+
+form input, form button {
+    display: block;
+    width: 100%;
+    margin-bottom: 15px;
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+}
+
+form input:focus {
+    border-color: #007bff;
+    outline: none;
+}
+
+/* Botones */
+button {
+    background-color: #007bff;
+    color: white;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
+
+/* Tabla */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+    background-color: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0px 4px 8px rgba(0,0,0,0.1);
+}
+
+table th, table td {
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+table th {
+    background-color: #007bff;
+    color: white;
+}
+
+table tr:hover {
+    background-color: #f1f1f1;
+}
+
+/* Botones dentro de tabla */
+table button {
+    width: auto;
+    padding: 6px 12px;
+    font-size: 14px;
+}
+
+/* Botón de "Listar todos" */
+#listarTodosClientes, #listarTodosProveedores {
+    background-color: #28a745;
+    margin-bottom: 20px;
+}
+
+#listarTodosClientes:hover, #listarTodosProveedores:hover {
+    background-color: #1e7e34;
+}
+
+/* ------------------- */
+/* RESPONSIVE DESIGN    */
+/* ------------------- */
+
+@media (max-width: 768px) {
+    nav ul {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    form {
+        padding: 15px;
+    }
+
+    form input, form button {
+        font-size: 14px;
+        padding: 8px;
+    }
+
+    table th, table td {
+        padding: 8px;
+        font-size: 14px;
+    }
+
+    h1 {
+        font-size: 20px;
+    }
+}
+
+@media (max-width: 480px) {
+    body {
+        padding: 10px;
+    }
+
+    form input, form button {
+        font-size: 12px;
+        padding: 6px;
+    }
+
+    table th, table td {
+        font-size: 12px;
+        padding: 6px;
+    }
+
+    h1 {
+        font-size: 18px;
+    }
+
+    nav ul {
+        padding: 0;
+    }
+}

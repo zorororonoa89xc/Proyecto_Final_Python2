@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestión de Negocio</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/styles.css') }}">
+</head>
+<body>
+    <nav>
+        <ul>
+            <li><a href="{{ url_for('index') }}">Inicio</a></li>
+            <li><a href="{{ url_for('clientes_page') }}">Clientes</a></li>
+            <li><a href="{{ url_for('proveedores_page') }}">Proveedores</a></li>
+        </ul>
+    </nav>
+
+    <h1>Crear Cliente</h1>
+    <form id="formCliente">
+        <input type="text" id="idCliente" placeholder="ID/NIT" required>
+        <input type="text" id="nombreCliente" placeholder="Nombre" required>
+        <input type="email" id="correoCliente" placeholder="Correo" required>
+        <input type="text" id="telefonoCliente" placeholder="Teléfono" required>
+        <button type="submit">Agregar Cliente</button>
+    </form>
+
+    <h1>Crear Proveedor</h1>
+    <form id="formProveedor">
+        <input type="text" id="idProveedor" placeholder="ID/NIT" required>
+        <input type="text" id="nombreProveedor" placeholder="Nombre" required>
+        <input type="email" id="correoProveedor" placeholder="Correo" required>
+        <input type="text" id="telefonoProveedor" placeholder="Teléfono" required>
+        <button type="submit">Agregar Proveedor</button>
+    </form>
+
+    <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+</body>
+</html>
